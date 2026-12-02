@@ -13,7 +13,7 @@ Contact: Yerkelife@gmail.com
 - **Data work:** data cleaning, exploratory analysis, reshaping tables
 
 ## Education
-SDU University, Kaskelen, Almaty, Kazakhstan. Bachelor's programme. Course: SDS 307 Modern Regression Analysis (Fall 2026).
+SDU University, Kaskelen, Almaty, Kazakhstan. Bachelor's programme. Major: Statistics and Data science
 
 ## Projects
 1. [Is overtime persistent?](#project-1-is-overtime-persistent) - predicting high overtime among Chicago city employees.
